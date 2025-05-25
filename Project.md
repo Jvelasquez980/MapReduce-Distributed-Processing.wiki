@@ -1,4 +1,4 @@
-# 🗂️ Project 3 – Distributed Processing with MapReduce (Hadoop)
+# Project 3 – Distributed Processing with MapReduce (Hadoop)
 
 **Course:** ST0263 – Special Topics in Telematics, 2025-1  
 **University:** EAFIT University  
@@ -6,13 +6,13 @@
 
 ---
 
-## 🎯 General Objective
+## General Objective
 
 To implement a complete distributed data processing pipeline using HDFS and the MapReduce model. The goal is to understand how batch architectures and distributed storage systems work from the ground up.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project simulates a real-world batch processing flow using Hadoop’s MapReduce framework. It allows students to gain hands-on experience with the key stages of distributed data processing:
 
@@ -23,7 +23,7 @@ This project simulates a real-world batch processing flow using Hadoop’s MapRe
 
 ---
 
-## 📁 Deliverables
+## Deliverables
 
 The GitHub repository must include:
 
@@ -35,7 +35,7 @@ The GitHub repository must include:
 
 ---
 
-## 📹 Video Presentation
+## Video Presentation
 
 Maximum duration: **10 minutes**  
 Must include:
@@ -47,7 +47,7 @@ Must include:
 
 ---
 
-## ✅ Scope
+## Scope
 
 - Run and test MapReduce programs on a Hadoop cluster (e.g., Amazon EMR)
 - Work with structured or semi-structured real-world datasets
@@ -57,7 +57,7 @@ Must include:
 
 ---
 
-## 📊 Suggested Data Sources
+## Suggested Data Sources
 
 You may choose data from any of the following open and free APIs or repositories:
 
