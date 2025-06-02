@@ -40,7 +40,7 @@ a_o,actividad,sector,tipo_de_precios,c_digo_departamento_divipola,departamento,v
 ##  Key Notes
 
 - `valor_miles_de_millones_de` represents GDP in **billions of COP**.
-- Department names may include UTF-8 characters (e.g., `Bogotá D.C.`, `Atlántico`).
+- Department names may include UTF-8 characters (e.g. `Atlántico`).
 - `tipo_de_precios` is critical for distinguishing **nominal** vs. **inflation-adjusted** (real) values.
 
 ---
