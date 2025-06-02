@@ -102,6 +102,12 @@ The value yield will have "PIB total" the result of add each index from that dep
 ```csv
 [2020, Antioquia],{"PIB total":123.45,"Promedio de PIB": 123.45,"Actividad con maximo PIB": {"actividad": "Construcción,Industria","valor": 123.45},"Datos totales": 1,"PIB de las actividades": {"Construcción,Industria":123.45}}
 ```
+Can be runned with
+```bash
+python .\mapreduce\scripts\total_gdp_by_department.py .\data\data\cleaned_gdp_data.csv > .\mapreduce\results\output.csv
+```
+(You must run getData.py before)
+
 - Script to get and run the mapreducer from the s3 bucket, and save the results in the same s3 bucket mapreduce\scripts\correr_map_reduce.txt
 
 ```bash
